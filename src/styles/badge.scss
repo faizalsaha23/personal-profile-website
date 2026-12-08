@@ -1,0 +1,4 @@
+$glow: #ff3a5e;
+.credit-list { list-style: none; padding: 0; display: grid; gap: 12px;
+  li { padding: 16px 20px; border-left: 4px solid $glow; }
+}
